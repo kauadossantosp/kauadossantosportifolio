@@ -1,0 +1,72 @@
+import { motion } from "framer-motion";
+import { MessageCircle, Instagram, Mail } from "lucide-react";
+
+const contacts = [
+  {
+    icon: MessageCircle,
+    label: "WhatsApp",
+    value: "62 99159-8301",
+    href: "https://wa.me/5562991598301",
+  },
+  {
+    icon: Instagram,
+    label: "Instagram",
+    value: "@kauadossantos._",
+    href: "https://instagram.com/kauadossantos._",
+  },
+  {
+    icon: Mail,
+    label: "Email",
+    value: "santospaulinokaua@gmail.com",
+    href: "mailto:santospaulinokaua@gmail.com",
+  },
+];
+
+const ContactSection = () => {
+  return (
+    <section id="contato" className="section-padding">
+      <div className="max-w-3xl mx-auto text-center">
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.7 }}
+        >
+          <p className="text-primary font-display text-sm tracking-[0.2em] uppercase mb-3">Contato</p>
+          <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
+            Vamos <span className="text-gradient">Conversar</span>
+          </h2>
+          <p className="text-muted-foreground mb-12">
+            Disponível para projetos, freelas, eventos e oportunidades profissionais.
+          </p>
+        </motion.div>
+
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          {contacts.map((c, i) => (
+            <motion.a
+              key={c.label}
+              href={c.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="glass rounded-xl px-6 py-5 flex items-center gap-4 transition-all duration-300 hover:glow-border hover:scale-[1.02] group"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: i * 0.1 }}
+            >
+              <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                <c.icon className="w-5 h-5 text-primary" />
+              </div>
+              <div className="text-left">
+                <p className="text-xs text-muted-foreground font-display uppercase tracking-wider">{c.label}</p>
+                <p className="text-sm font-display font-semibold text-foreground">{c.value}</p>
+              </div>
+            </motion.a>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default ContactSection;
