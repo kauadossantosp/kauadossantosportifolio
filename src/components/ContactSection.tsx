@@ -72,7 +72,7 @@ const ContactSection = () => {
               href={c.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="glass rounded-xl px-6 py-5 flex items-center gap-4 transition-all duration-300 hover:glow-border hover:scale-[1.02] group"
+              className="glass rounded-xl px-6 py-5 flex items-center gap-4 transition-all duration-300 hover:glow-border hover:scale-[1.02] group overflow-hidden"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -81,9 +81,9 @@ const ContactSection = () => {
               <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
                 <c.icon className="w-5 h-5 text-primary" />
               </div>
-              <div className="text-left">
+              <div className="text-left min-w-0">
                 <p className="text-xs text-muted-foreground font-display uppercase tracking-wider">{c.label}</p>
-                <p className="text-sm font-display font-semibold text-foreground">{c.value}</p>
+                <p className="text-sm font-display font-semibold text-foreground truncate">{c.value}</p>
               </div>
             </motion.a>
           ))}
