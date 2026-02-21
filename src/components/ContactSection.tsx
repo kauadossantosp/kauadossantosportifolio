@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MessageCircle, Instagram, Mail, Linkedin, Github, FileDown } from "lucide-react";
+import { MessageCircle, Instagram, Linkedin, Github, FileDown } from "lucide-react";
 
 const contacts = [
   {
@@ -13,12 +13,6 @@ const contacts = [
     label: "Instagram",
     value: "@kauadossantos._",
     href: "https://instagram.com/kauadossantos._",
-  },
-  {
-    icon: Mail,
-    label: "Email",
-    value: "santospaulinokaua@gmail.com",
-    href: "mailto:santospaulinokaua@gmail.com",
   },
   {
     icon: Linkedin,
