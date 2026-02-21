@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MessageCircle, Instagram, Mail } from "lucide-react";
+import { MessageCircle, Instagram, Mail, Linkedin, Github, FileDown } from "lucide-react";
 
 const contacts = [
   {
@@ -20,6 +20,18 @@ const contacts = [
     value: "santospaulinokaua@gmail.com",
     href: "mailto:santospaulinokaua@gmail.com",
   },
+  {
+    icon: Linkedin,
+    label: "LinkedIn",
+    value: "Kauã Paulino",
+    href: "https://www.linkedin.com/in/kauadossantospaulino",
+  },
+  {
+    icon: Github,
+    label: "GitHub",
+    value: "kauadossantosp",
+    href: "https://github.com/kauadossantosp",
+  },
 ];
 
 const ContactSection = () => {
@@ -36,12 +48,24 @@ const ContactSection = () => {
           <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
             Vamos <span className="text-gradient">Conversar</span>
           </h2>
-          <p className="text-muted-foreground mb-12">
+          <p className="text-muted-foreground mb-8">
             Disponível para projetos, freelas, eventos e oportunidades profissionais.
           </p>
+          <motion.a
+            href="/Curriculo_Kaua_Santos_Paulino.pdf"
+            download
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-display font-semibold text-sm transition-all duration-300 hover:scale-[1.03] hover:shadow-lg hover:shadow-primary/25 mb-12"
+            initial={{ opacity: 0, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+          >
+            <FileDown className="w-4 h-4" />
+            Baixar Currículo
+          </motion.a>
         </motion.div>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 justify-center">
           {contacts.map((c, i) => (
             <motion.a
               key={c.label}
