@@ -9,16 +9,16 @@ const projects = [
     link: "https://quiet-sfogliatella-9200b4.netlify.app/",
   },
   {
-    title: "Site Institucional – Docura da Adri",
-    description: "Site institucional para confeitaria com identidade visual personalizada e layout responsivo focado em presença digital profissional.",
+    title: "Site Hamburgueria – Restofy Burger",
+    description: "Site para hamburgueria com cardápio digital, design atrativo e layout responsivo para uma experiência completa ao cliente.",
     tech: ["HTML", "CSS", "JavaScript"],
-    link: "https://docuradaadri.netlify.app/",
+    link: "https://restofyburger.netlify.app/",
   },
   {
-    title: "Landing Page – Vortex Digital",
-    description: "Landing page estratégica desenvolvida para captação de clientes, com estrutura persuasiva e design moderno.",
+    title: "Site Pizzaria – Mega Pizzaria",
+    description: "Site para pizzaria com apresentação do cardápio, layout moderno e responsivo, focado em atrair e converter clientes.",
     tech: ["HTML", "CSS", "JavaScript"],
-    link: "https://vortexdigital.netlify.app/",
+    link: "https://megapizzaria.netlify.app/",
   },
 ];
 
